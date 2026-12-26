@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate*
+*.tfplan
+*.plan
+*.tfvars
+*.tfvars.json
+*.auto.tfvars*
+.env*
+*.pem
+*.key
+*.log
+__pycache__/
+.idea/
+private/

@@ -1,0 +1,19 @@
+name: Foundation CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: OpenProjectX/jenkins-pipelines@fe43206034da422bd7d0134cbccdd46f67dbdc04
+        with:
+          jenkinsfile: Jenkinsfile
+          opentofu-version: '1.13.13'

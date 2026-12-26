@@ -10,10 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: OpenProjectX/jenkins-pipelines@fe43206034da422bd7d0134cbccdd46f67dbdc04
+      - uses: OpenProjectX/jenkins-pipelines@5f06b13781c38ec2d4382129e3816f9715a38c9c
         with:
           jenkinsfile: Jenkinsfile
+          infrastructure-checks: 'true'
           opentofu-version: '1.13.13'
